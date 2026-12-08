@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "universe-soil-moisture-with-i2c-lcd",
+  "title": "Soil Moisture with I2C LCD",
+  "summary": "Measures soil moisture using a soil moisture sensor and displays the moisture percentage on an I2C LCD using Arduino Mega 2560.",
+  "description": "Measures soil moisture using a soil moisture sensor and displays the moisture percentage on an I2C LCD using Arduino Mega 2560.",
+  "image": "assets/onboarding/onboarding_ai.png",
+  "board": "Arduino Uno R3",
+  "author": "iLabs Creator",
+  "tags": [
+    "Arduino Mega 2560",
+    "Soil Moisture",
+    "I2C LCD",
+    "Analog Sensor",
+    "Smart Agriculture",
+    "Plant Monitoring",
+    "Embedded Systems"
+  ],
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 30,
+  "stars": 0,
+  "featured": false,
+  "components": [
+    "- Arduino Mega 2560",
+    "- Soil Moisture Sensor Module (Analog Output)",
+    "- 16x2 I2C LCD Display",
+    "- Jumper Wires",
+    "- USB Cable / 5V Power Supply"
+  ],
+  "wiring": [
+    "SM VCC  → 5V",
+    "SM GND  → GND",
+    "SM AO   → A0",
+    "LCD VCC  → 5V",
+    "LCD GND  → GND",
+    "LCD SDA  → SDA (Pin 20)",
+    "LCD SCL  → SCL (Pin 21)"
+  ],
+  "libraries": [
+    "LiquidCrystal_I2C.h – I2C LCD control"
+  ],
+  "code": "\n#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n\n// Initialize I2C LCD\nLiquidCrystal_I2C lcd(0x27, 16, 2);\n\n// Soil moisture sensor analog pin\nconst int sensorPin = A0;\n\n// Calibration values (adjust according to your sensor)\nint dryValue = 800;\nint wetValue = 350;\n\nvoid setup() {\n  Serial.begin(9600);\n\n  // Initialize LCD\n  Wire.begin();\n  lcd.init();\n  lcd.backlight();\n\n  lcd.setCursor(0, 0);\n  lcd.print(\"Soil Moisture\");\n  lcd.setCursor(0, 1);\n  lcd.print(\"Initializing...\");\n  \n  delay(2000);\n  lcd.clear();\n}\n\nvoid loop() {\n  // Read sensor value\n  int sensorValue = analogRead(sensorPin);\n\n  // Convert sensor reading into percentage\n  int moisturePercent = map(\n    sensorValue,\n    dryValue,\n    wetValue,\n    0,\n    100\n  );\n\n  moisturePercent = constrain(moisturePercent, 0, 100);\n\n  // Display on LCD\n  lcd.setCursor(0, 0);\n  lcd.print(\"Soil Moisture\");\n\n  lcd.setCursor(0, 1);\n  lcd.print(\"Level: \");\n  lcd.print(moisturePercent);\n  lcd.print(\"%     \");\n\n  // Serial Monitor output\n  Serial.print(\"Sensor Value: \");\n  Serial.print(sensorValue);\n\n  Serial.print(\" | Moisture: \");\n  Serial.print(moisturePercent);\n  Serial.println(\"%\");\n\n  delay(1000);\n}\n",
+  "sourceUrl": "",
+  "status": "Published",
+  "progress": 0,
+  "updatedAt": "2026-12-08T13:44:07.356Z",
+  "origin": "universe"
+}
