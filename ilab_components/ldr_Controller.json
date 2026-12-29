@@ -1,0 +1,24 @@
+{
+  "id": "ilabs.ldrcontroller",
+  "slug": "ldr-controller",
+  "name": "ldr Controller",
+  "displayName": "ldrcontroller",
+  "version": "1.0.0",
+  "description": "Programmable controller component with digital GPIO, analog input, Blockly blocks and Arduino C++ code generation.",
+  "category": "Measuring Sensor",
+  "controllers": [
+    "arduino-uno",
+    "arduino-nano",
+    "arduino-mega",
+    "esp32"
+  ],
+  "pinsCount": 3,
+  "filesCount": 12,
+  "fileName": "ldr_Controller.ilcomp",
+  "encrypted": true,
+  "sizeBytes": 12070,
+  "digest": "cd46424a5be8bdd879f7a41275c2c0d7e6b9df62a0383fa975cfc9e7fffd7d1e",
+  "sdkVersion": "1.0.0",
+  "formatVersion": "1.0.0",
+  "updatedAt": "2026-12-29T09:24:10.327Z"
+}
