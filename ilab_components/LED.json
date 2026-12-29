@@ -1,0 +1,24 @@
+{
+  "id": "ilabs.led-2",
+  "slug": "led",
+  "name": "LED",
+  "displayName": "LED",
+  "version": "1.0.0",
+  "description": "Analog measuring sensor with threshold detection, Blockly blocks and Arduino C++ code generation.",
+  "category": "Measuring Sensor",
+  "controllers": [
+    "arduino-uno",
+    "arduino-nano",
+    "arduino-mega",
+    "esp32"
+  ],
+  "pinsCount": 2,
+  "filesCount": 12,
+  "fileName": "LED.ilcomp",
+  "encrypted": true,
+  "sizeBytes": 10879,
+  "digest": "29a5a9674e4ece0a829dad93a1180a5b3d310fa517dd97d132214ec2842f3b02",
+  "sdkVersion": "1.0.0",
+  "formatVersion": "1.0.0",
+  "updatedAt": "2026-12-29T13:11:16.429Z"
+}
