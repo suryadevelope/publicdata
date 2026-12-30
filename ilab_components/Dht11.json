@@ -1,0 +1,24 @@
+{
+  "id": "ilabs.surya.dht11",
+  "slug": "dht11",
+  "name": "Dht11",
+  "displayName": "DHT11",
+  "version": "1.0.0",
+  "description": "Analog measuring sensor with threshold detection, Blockly blocks and Arduino C++ code generation.",
+  "category": "Measuring Sensor",
+  "controllers": [
+    "arduino-uno",
+    "arduino-nano",
+    "arduino-mega",
+    "esp32"
+  ],
+  "pinsCount": 3,
+  "filesCount": 14,
+  "fileName": "Dht11.ilcomp",
+  "encrypted": true,
+  "sizeBytes": 45758,
+  "digest": "740084f51b2204e603cb5cf15a138ebd191b0be8b315238224954a266d4b47ca",
+  "sdkVersion": "1.0.0",
+  "formatVersion": "1.0.0",
+  "updatedAt": "2026-12-30T06:08:00.013Z"
+}
