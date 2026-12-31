@@ -1,0 +1,24 @@
+{
+  "id": "ilabs.surya.i2clcd",
+  "slug": "i2c-lcd",
+  "name": "I2C  LCD",
+  "displayName": "i2c_lcd_display",
+  "version": "1.0.0",
+  "description": "Visualiser / meter component with PWM data input, Blockly display blocks and live bar-meter preview.",
+  "category": "Visualiser",
+  "controllers": [
+    "arduino-uno",
+    "arduino-nano",
+    "arduino-mega",
+    "esp32"
+  ],
+  "pinsCount": 4,
+  "filesCount": 13,
+  "fileName": "I2C_LCD.ilcomp",
+  "encrypted": true,
+  "sizeBytes": 35809,
+  "digest": "0ec3c6399a3f60ae143ffe9b413efc22a18b54b30e402026c85ebdbca1088e43",
+  "sdkVersion": "1.0.0",
+  "formatVersion": "1.0.0",
+  "updatedAt": "2026-12-31T05:33:14.497Z"
+}
