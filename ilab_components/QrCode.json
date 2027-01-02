@@ -1,0 +1,24 @@
+{
+  "id": "ilabs.surya.qr-code",
+  "slug": "qrcode",
+  "name": "QrCode",
+  "displayName": "Qr Code",
+  "version": "1.0.0",
+  "description": "Coding-only library module with Blockly blocks, Arduino C++ generation, and optional bundled libraries. No pins, SVG artwork, or simulation.",
+  "category": "Code Library",
+  "controllers": [
+    "arduino-uno",
+    "arduino-nano",
+    "arduino-mega",
+    "esp32"
+  ],
+  "pinsCount": 0,
+  "filesCount": 9,
+  "fileName": "QrCode.ilcomp",
+  "encrypted": true,
+  "sizeBytes": 45348,
+  "digest": "4bc046712490164035029ac451626f37622dc0fe071abfd0a807aa82cd432b6e",
+  "sdkVersion": "1.0.0",
+  "formatVersion": "1.0.0",
+  "updatedAt": "2027-01-02T13:50:32.813Z"
+}
